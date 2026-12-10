@@ -9,3 +9,6 @@ The develop branch contains integration-ready reporting changes.
 - Discharge count
 - Average length of stay
 - Healthcare reporting documentation
+
+Develop branch: Approved reporting enhancements.
+Feature branch: Monthly reporting enhancements.
