@@ -11,3 +11,4 @@ The develop branch contains integration-ready reporting changes.
 - Healthcare reporting documentation
 
 Develop branch: Approved reporting enhancements.
+Feature branch: Monthly reporting enhancements.
